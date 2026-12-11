@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" width="300" height="80">
+  <style>
+    .wm { font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 800;
+          font-style: italic; letter-spacing: 2px; }
+  </style>
+  <text x="150" y="56" text-anchor="middle" class="wm" font-size="52" fill="#E4002B">DHIVA</text>
+</svg>
